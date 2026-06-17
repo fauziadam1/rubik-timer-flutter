@@ -1,0 +1,28 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "pertemuan5-9506e",
+          "appId": "1:1031406116794:android:4cd8aa6c2a62b1a67fc783",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "pertemuan5-9506e",
+          "configurations": {
+            "android": "1:1031406116794:android:4cd8aa6c2a62b1a67fc783",
+            "ios": "1:1031406116794:ios:c31cc60d4bb9eb2b7fc783",
+            "macos": "1:1031406116794:ios:c31cc60d4bb9eb2b7fc783",
+            "web": "1:1031406116794:web:ccffbbe10ba357007fc783",
+            "windows": "1:1031406116794:web:be71cd7d878a1d6f7fc783"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "rules": "firestore.rules"
+  }
+}
